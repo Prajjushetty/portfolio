@@ -232,13 +232,8 @@ a { text-decoration: none; color: inherit; }
   position: relative;
   z-index: 2;
   width: min(48vw, 340px);
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  object-position: center 20%;
-  border-radius: 8px;
-  filter: grayscale(0.15) contrast(1.08) brightness(0.95);
-  -webkit-mask-image: linear-gradient(to bottom, black 82%, transparent 100%);
-  mask-image: linear-gradient(to bottom, black 82%, transparent 100%);
+  height: auto;
+  object-fit: contain;
   will-change: transform;
 }
 
